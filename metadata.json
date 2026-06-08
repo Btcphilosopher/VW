@@ -1,0 +1,6 @@
+{
+  "name": "Volkswagen Future Mobility",
+  "description": "An interactive, responsive Volkswagen Future Mobility Web 3.0 portal showcasing future vehicle lineups, software-driven ecosystems, and interactive sustainable metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
